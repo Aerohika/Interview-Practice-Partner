@@ -3,12 +3,14 @@
 
 Author: Aastha
 
+Repository Link: https://github.com/Aerohika/Interview-Practice-Partner
+
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Interview%20Practice%20Partner-Voice%20Mock%20Interview%20Agent-blue?style=for-the-badge&logo=spark&logoColor=white">
 </p>
 
 <p align="center">
-  <b>Simulate real job interviews using AI — ask, answer, learn & improve</b><br>
+  <b>Simulate real job interviews using AI : ask, answer, learn & improve</b><br>
   <sub>Voice-powered mock interview assistant built with Streamlit + Whisper + Gemini</sub>
 </p>
 
