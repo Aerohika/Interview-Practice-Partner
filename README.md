@@ -5,6 +5,8 @@ Author: Aastha
 
 Repository Link: https://github.com/Aerohika/Interview-Practice-Partner
 
+Demo Video Link : https://drive.google.com/file/d/1zuLtyU3IP6yWc7j29oJM3iNDOZj8i_lq/view?usp=drivesdk
+
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Interview%20Practice%20Partner-Voice%20Mock%20Interview%20Agent-blue?style=for-the-badge&logo=spark&logoColor=white">
 </p>
